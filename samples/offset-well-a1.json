@@ -1,0 +1,28 @@
+{
+  "profile": {
+    "wellName": "邻井A-1(样例剖面)",
+    "totalDepthM": 5000,
+    "segments": [
+      { "name": "松散覆盖层",   "topDepthM": 0,    "bottomDepthM": 250,  "porePressureEmw": 1.02, "fracturePressureEmw": 1.42 },
+      { "name": "砂砾岩浅层",  "topDepthM": 250,  "bottomDepthM": 900,  "porePressureEmw": 1.04, "fracturePressureEmw": 1.60 },
+      { "name": "正常压力泥岩", "topDepthM": 900,  "bottomDepthM": 1800, "porePressureEmw": 1.07, "fracturePressureEmw": 1.78 },
+      { "name": "压力过渡带",  "topDepthM": 1800, "bottomDepthM": 2600, "porePressureEmw": 1.28, "fracturePressureEmw": 1.70 },
+      { "name": "高压泥岩",    "topDepthM": 2600, "bottomDepthM": 3400, "porePressureEmw": 1.52, "fracturePressureEmw": 1.86 },
+      { "name": "异常高压气层", "topDepthM": 3400, "bottomDepthM": 4200, "porePressureEmw": 1.74, "fracturePressureEmw": 2.02 },
+      { "name": "低压目的油层", "topDepthM": 4200, "bottomDepthM": 5000, "porePressureEmw": 1.38, "fracturePressureEmw": 1.72 }
+    ]
+  },
+  "options": {
+    "gravity": 9.81,
+    "swabMarginEmw": 0.08,
+    "surgeMarginEmw": 0.10,
+    "maxDifferentialPressureMpa": 12.0,
+    "kickSafetyMarginMpa": 0.5,
+    "targetWindowMarginEmw": 0.05,
+    "targetKickMarginMpa": 0.8,
+    "conductorMinDepthM": 30.0,
+    "conductorMaxDepthM": 500.0,
+    "maxCasingStrings": 6
+  },
+  "strategy": "compare"
+}
