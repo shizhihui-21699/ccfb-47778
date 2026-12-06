@@ -1,0 +1,10 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/CasingDesign.App/CasingDesign.App.csproj" />
+    <Project Path="src/CasingDesign.Core/CasingDesign.Core.csproj" />
+    <Project Path="src/CasingDesign.FakeModel/CasingDesign.FakeModel.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/CasingDesign.Core.Tests/CasingDesign.Core.Tests.csproj" />
+  </Folder>
+</Solution>
